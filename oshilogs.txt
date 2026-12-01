@@ -12,7 +12,90 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Silvia =====
-[1]Silvia      |10:41:17 | 30-11-2026| dashboard ERROR: dashboard http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Silvia      |18:11:08 | 01-12-2026| login OK @silviaa_kinley | score=3690 rank=2168
+[1]Silvia      |18:11:08 | 01-12-2026| serverTime=2026-12-01T18:11:08.000Z local=2026-12-01T18:11:08.514Z
+--> [1]Silvia menjalankan: Claim Daily
+[1]Silvia      |18:11:10 | 01-12-2026| daily: OK +10 poin score=3700
+--> [1]Silvia menjalankan: Auto All Tasks (18 pending)
+[1]Silvia      |18:11:11 | 01-12-2026| [1/18] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/silviaa_kinley/status/2127827327090056969
+[1]Silvia      |18:11:11 | 01-12-2026| delay 10s...
+[1]Silvia      |18:11:22 | 01-12-2026| [2/18] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/silviaa_kinley/status/2127827508922641518
+[1]Silvia      |18:11:22 | 01-12-2026| delay 10s...
+[1]Silvia      |18:11:35 | 01-12-2026| [3/18] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/silviaa_kinley/status/2127827540168649391
+[1]Silvia      |18:11:35 | 01-12-2026| delay 10s...
+[1]Silvia      |18:11:47 | 01-12-2026| [4/18] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/silviaa_kinley/status/2127827458475969143
+[1]Silvia      |18:11:47 | 01-12-2026| delay 10s...
+[1]Silvia      |18:11:59 | 01-12-2026| [5/18] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/silviaa_kinley/status/2127827482867614018
+[1]Silvia      |18:11:59 | 01-12-2026| delay 10s...
+[1]Silvia      |18:12:10 | 01-12-2026| [6/18] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/silviaa_kinley/status/2127827797126549962
+[1]Silvia      |18:12:10 | 01-12-2026| delay 10s...
+[1]Silvia      |18:12:22 | 01-12-2026| [7/18] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/silviaa_kinley/status/2127827703840489033
+[1]Silvia      |18:12:22 | 01-12-2026| delay 10s...
+[1]Silvia      |18:12:34 | 01-12-2026| [8/18] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/silviaa_kinley/status/2127827642526578720
+[1]Silvia      |18:12:34 | 01-12-2026| delay 10s...
+[1]Silvia      |18:12:45 | 01-12-2026| [9/18] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/silviaa_kinley/status/2127827872297791718
+[1]Silvia      |18:12:45 | 01-12-2026| delay 10s...
+[1]Silvia      |18:12:57 | 01-12-2026| [10/18] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/silviaa_kinley/status/2127827946420397371
+[1]Silvia      |18:12:57 | 01-12-2026| delay 10s...
+[1]Silvia      |18:13:08 | 01-12-2026| [11/18] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/silviaa_kinley/status/2127827794271273661
+[1]Silvia      |18:13:08 | 01-12-2026| delay 10s...
+[1]Silvia      |18:13:20 | 01-12-2026| [12/18] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/silviaa_kinley/status/2127828119435848625
+[1]Silvia      |18:13:20 | 01-12-2026| delay 10s...
+[1]Silvia      |18:13:32 | 01-12-2026| [13/18] a77eaf84 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/silviaa_kinley/status/2127827912173631410
+[1]Silvia      |18:13:32 | 01-12-2026| delay 10s...
+[1]Silvia      |18:13:44 | 01-12-2026| [14/18] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/silviaa_kinley/status/2127828246725165008
+[1]Silvia      |18:13:44 | 01-12-2026| delay 10s...
+[1]Silvia      |18:13:55 | 01-12-2026| [15/18] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/silviaa_kinley/status/2127828031606784389
+[1]Silvia      |18:13:55 | 01-12-2026| delay 10s...
+[1]Silvia      |18:14:07 | 01-12-2026| [16/18] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/silviaa_kinley/status/2127828160356991615
+[1]Silvia      |18:14:07 | 01-12-2026| delay 10s...
+[1]Silvia      |18:14:19 | 01-12-2026| [17/18] cf66ed7b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/silviaa_kinley/status/2127828372592615238
+[1]Silvia      |18:14:19 | 01-12-2026| delay 10s...
+[1]Silvia      |18:14:30 | 01-12-2026| [18/18] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/silviaa_kinley/status/2127828115649780739
+[1]Silvia      |18:14:30 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Silvia      |18:14:32 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/silviaa_kinley/status/2127828152237875229
+--> [1]Silvia menjalankan: Watch Anime
+[1]Silvia      |18:14:33 | 01-12-2026| watch: semua video sudah completed
+--> [1]Silvia menjalankan: Read Article
+[1]Silvia      |18:14:33 | 01-12-2026| news: 35/35 artikel selesai dibaca
+[1]Silvia      |18:14:34 | 01-12-2026| mint eligibility: {"userId":"1597034546339655680","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@ksilviaa","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":n
+[1]Silvia      |18:14:34 | 01-12-2026| news: semua artikel sudah dibaca
+--> [1]Silvia menjalankan: Quiz Anime
+--> [1]Silvia menjalankan: Music Missions (realtime, bisa lama!)
+[1]Silvia      |18:14:36 | 01-12-2026| music: kedua misi sudah tercapai, stop
+[1]Silvia      |18:14:36 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Silvia      |18:14:36 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Silvia      |18:14:36 | 01-12-2026| mission anime-completed-3: sudah diklaim
+--> [1]Silvia menjalankan: Claim Missions
+[1]Silvia      |18:14:36 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Silvia      |18:14:36 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Silvia      |18:14:36 | 01-12-2026| mission anime-completed-3: sudah diklaim
+--> [1]Silvia menjalankan: Check Eligibility
+
+--- eligibility [1]Silvia ---
+  @silviaa_kinley | score=3690 rank=2168
+  tasks    [####----------------] 4/22
+  mission  music-listens-10:      claimed
+  mission  music-minutes-30:      claimed
+  mission  anime-completed-3:     claimed
+  quiz     [?]
+  watch    [####################] 22/17
+  music    [#################---] 11/13
+  artikel  [####################] 35/35
+  mint: requirementsMet=false mintOpen=false discord=true
+
+--> [1]Silvia menjalankan: Read Manga
+[1]Silvia      |18:14:39 | 01-12-2026| manga: 0/13 chapter belum completed
+--> [1]Silvia menjalankan: Get Gift
+[1]Silvia      |18:14:41 | 01-12-2026| gift: 3/12 belum diterima
+[1]Silvia      |18:14:42 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Silvia      |18:14:45 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Silvia      |18:14:47 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+--> [1]Silvia menjalankan: Setup Profile
+[1]Silvia      |18:14:50 | 01-12-2026| profile: bio="https://x.com/silviaa_kinley" fav=kagura rewardAt=1791417555
+[1]Silvia      |18:14:50 | 01-12-2026| profile: bonus sudah diklaim, skip
+--> [1]Silvia menjalankan: Bind Wallet
+[1]Silvia      |18:14:51 | 01-12-2026| wallet: sudah terikat EC3cX4LVCv... (solana)
 
 == RINGKASAN ==
-- Silvia: daily=- | tasks OK 0/0
+- Silvia: daily=claimed | tasks OK 19/19 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
